@@ -1,0 +1,12 @@
+{
+  "name": "example-playwright-signup",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@mx-forwarder/sdk": "^0.1.0",
+    "@playwright/test": "^1.48.0"
+  }
+}
